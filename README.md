@@ -24,8 +24,24 @@ Busco minha **primeira oportunidade de estágio em TI**.
 - 🎓 Cursando Tecnólogo em ADS na Unifor (ago/2026 – fev/2029)
 - ✅ Concluí o curso de Algoritmos e Lógica de Programação
 - 🔨 Aprendendo HTML e CSS na prática, construindo meu próprio portfólio
+- 📖 Estudando JavaScript, Java e Programação Orientada a Objetos (POO)
 - 🎯 Me preparando para a certificação GitHub Foundations, pela DataCamp
 - 🔭 Interesse, no médio e longo prazo, em Dados, Inteligência Artificial e Ciência de Dados
+
+<!-- Seção de ícones. Cada ícone é um arquivo PNG guardado na pasta "icones" deste repositório. Para adicionar outro, coloque o PNG na pasta e copie uma linha de <img>, trocando o nome do arquivo e o texto de alt e title. O width="48" define o tamanho na tela. Os nomes ao lado de cada linha ajudam a identificar os ícones. -->
+## 🛠️ Tecnologias e ferramentas
+
+**Ferramentas que uso**
+
+<img src="icones/chatgpt.png" alt="ChatGPT" title="ChatGPT" width="48" height="48"> <img src="icones/claude.png" alt="Claude" title="Claude" width="48" height="48"> <img src="icones/vscode.png" alt="VS Code" title="VS Code" width="48" height="48"> <img src="icones/intellij.png" alt="IntelliJ IDEA" title="IntelliJ IDEA" width="48" height="48"> <img src="icones/github.png" alt="GitHub" title="GitHub" width="48" height="48">
+
+ChatGPT · Claude · VS Code · IntelliJ · GitHub
+
+**Estudando e praticando**
+
+<img src="icones/html.png" alt="HTML" title="HTML" width="48" height="48"> <img src="icones/css.png" alt="CSS" title="CSS" width="48" height="48"> <img src="icones/javascript.png" alt="JavaScript" title="JavaScript" width="48" height="48"> <img src="icones/java.png" alt="Java" title="Java" width="48" height="48">
+
+HTML · CSS · JavaScript · Java · Programação Orientada a Objetos (POO)
 
 <!-- Projetos em destaque. Os links levam para o site real de cada projeto. -->
 ## 🚀 Projetos
@@ -37,11 +53,11 @@ Tecnologias do projeto: Python, OpenCV, MediaPipe e Tkinter. O código-fonte é 
 **[Meu portfólio](https://josearoldodev.vercel.app)**
 Site pessoal em HTML, CSS e JavaScript, com versão em português e inglês. Também é meu principal projeto de estudo: estou aprendendo a entender e evoluir o código aos poucos, com apoio de IA.
 
-<!-- O logo precisa estar no repositório como linkedin.png. height="18" ajusta o tamanho. -->
+<!-- O logo do LinkedIn fica na pasta icones, como icones/linkedin.png. height="18" ajusta o tamanho. -->
 ## 📫 Onde me encontrar
 
 - 🌐 Portfólio: [josearoldodev.vercel.app](https://josearoldodev.vercel.app)
-- <img src="linkedin.png" alt="LinkedIn" height="18"> LinkedIn: [José Arôldo Maciel Neto](https://www.linkedin.com/in/joséarôldomacielneto)
+- <img src="icones/linkedin.png" alt="LinkedIn" height="18"> LinkedIn: [José Arôldo Maciel Neto](https://www.linkedin.com/in/joséarôldomacielneto)
 
 ---
 
@@ -60,8 +76,23 @@ I'm looking for my **first IT internship opportunity**.
 - 🎓 Pursuing an Associate Degree in Systems Analysis and Development at Unifor (Aug 2026 – Feb 2029)
 - ✅ Completed a Programming Logic and Algorithms course
 - 🔨 Learning HTML and CSS by building my own portfolio
+- 📖 Studying JavaScript, Java and Object-Oriented Programming (OOP)
 - 🎯 Preparing for the GitHub Foundations certification with DataCamp
 - 🔭 Long-term interest in Data, Artificial Intelligence and Data Science
+
+## 🛠️ Technologies and tools
+
+**Tools I use**
+
+<img src="icones/chatgpt.png" alt="ChatGPT" title="ChatGPT" width="48" height="48"> <img src="icones/claude.png" alt="Claude" title="Claude" width="48" height="48"> <img src="icones/vscode.png" alt="VS Code" title="VS Code" width="48" height="48"> <img src="icones/intellij.png" alt="IntelliJ IDEA" title="IntelliJ IDEA" width="48" height="48"> <img src="icones/github.png" alt="GitHub" title="GitHub" width="48" height="48">
+
+ChatGPT · Claude · VS Code · IntelliJ · GitHub
+
+**Studying and practicing**
+
+<img src="icones/html.png" alt="HTML" title="HTML" width="48" height="48"> <img src="icones/css.png" alt="CSS" title="CSS" width="48" height="48"> <img src="icones/javascript.png" alt="JavaScript" title="JavaScript" width="48" height="48"> <img src="icones/java.png" alt="Java" title="Java" width="48" height="48">
+
+HTML · CSS · JavaScript · Java · Object-Oriented Programming (OOP)
 
 ## 🚀 Projects
 
@@ -75,4 +106,4 @@ Personal website built with HTML, CSS and JavaScript, available in Portuguese an
 ## 📫 Find me
 
 - 🌐 Portfolio: [josearoldodev.vercel.app/en](https://josearoldodev.vercel.app/en/)
-- <img src="linkedin.png" alt="LinkedIn" height="18"> LinkedIn: [José Arôldo Maciel Neto](https://www.linkedin.com/in/joséarôldomacielneto)
+- <img src="icones/linkedin.png" alt="LinkedIn" height="18"> LinkedIn: [José Arôldo Maciel Neto](https://www.linkedin.com/in/joséarôldomacielneto)
