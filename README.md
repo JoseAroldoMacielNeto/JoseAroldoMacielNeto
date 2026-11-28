@@ -36,4 +36,5 @@ Site pessoal em HTML, CSS e JavaScript, com versão em português e inglês. Tam
 ## 📫 Onde me encontrar
 
 - 🌐 Portfólio: [josearoldodev.vercel.app](https://josearoldodev.vercel.app)
-- 💼 LinkedIn: [José Arôldo Maciel Neto](https://www.linkedin.com/in/joséarôldomacielneto)
+<!-- Logo oficial do LinkedIn: o arquivo linkedin.png precisa estar na raiz do mesmo repositório. height="18" ajusta o tamanho para ficar do tamanho do texto. -->
+- <img src="linkedin.png" alt="LinkedIn" height="18"> LinkedIn: [José Arôldo Maciel Neto](https://www.linkedin.com/in/joséarôldomacielneto)
