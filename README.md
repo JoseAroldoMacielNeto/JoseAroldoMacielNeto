@@ -3,7 +3,7 @@
   Este arquivo aparece no topo da página github.com/JoseAroldoMacielNeto.
   Ele só funciona se estiver em um repositório PÚBLICO chamado exatamente
   igual ao nome de usuário: JoseAroldoMacielNeto.
-  Tudo que está entre "<!--" e "-->" (como este bloco) NÃO aparece no perfil:
+  Blocos de comentário como este NÃO aparecem no perfil:
   são só explicações para quem for editar o arquivo depois.
 -->
 
