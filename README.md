@@ -53,13 +53,12 @@ Tecnologias do projeto: Python, OpenCV, MediaPipe e Tkinter. O código-fonte é 
 **[Meu portfólio](https://josearoldodev.vercel.app)**
 Site pessoal em HTML, CSS e JavaScript, com versão em português e inglês. Também é meu principal projeto de estudo: estou aprendendo a entender e evoluir o código aos poucos, com apoio de IA.
 
-<!-- O logo do LinkedIn fica na pasta icones, como icones/linkedin.png. height="18" ajusta o tamanho. -->
+<!-- Os logos do LinkedIn e da Credly ficam na pasta icones. height ajusta o tamanho, e align="middle" centraliza o ícone na altura do texto, para as linhas ficarem com o mesmo espaçamento. -->
 ## 📫 Onde me encontrar
 
 - 🌐 Portfólio: [josearoldodev.vercel.app](https://josearoldodev.vercel.app)
-- <img src="icones/linkedin.png" alt="LinkedIn" height="18"> LinkedIn: [José Arôldo Maciel Neto](https://www.linkedin.com/in/joséarôldomacielneto)
-<!-- Logo da Credly: arquivo icones/credly.png, com fundo branco para aparecer bem também no tema escuro. height="26" ajusta o tamanho. -->
-- <img src="icones/credly.png" alt="Credly" height="26"> Medalhas digitais: [Meu perfil na Credly](https://www.credly.com/users/jose-aroldo-maciel-neto)
+- <img src="icones/linkedin.png" alt="LinkedIn" height="20" align="middle"> LinkedIn: [José Arôldo Maciel Neto](https://www.linkedin.com/in/joséarôldomacielneto)
+- <img src="icones/credly.png" alt="Credly" height="24" align="middle"> Medalhas digitais: [Meu perfil na Credly](https://www.credly.com/users/jose-aroldo-maciel-neto)
 
 ---
 
@@ -108,5 +107,5 @@ Personal website built with HTML, CSS and JavaScript, available in Portuguese an
 ## 📫 Find me
 
 - 🌐 Portfolio: [josearoldodev.vercel.app/en](https://josearoldodev.vercel.app/en/)
-- <img src="icones/linkedin.png" alt="LinkedIn" height="18"> LinkedIn: [José Arôldo Maciel Neto](https://www.linkedin.com/in/joséarôldomacielneto)
-- <img src="icones/credly.png" alt="Credly" height="26"> Digital badges: [My Credly profile](https://www.credly.com/users/jose-aroldo-maciel-neto)
+- <img src="icones/linkedin.png" alt="LinkedIn" height="20" align="middle"> LinkedIn: [José Arôldo Maciel Neto](https://www.linkedin.com/in/joséarôldomacielneto)
+- <img src="icones/credly.png" alt="Credly" height="24" align="middle"> Digital badges: [My Credly profile](https://www.credly.com/users/jose-aroldo-maciel-neto)
