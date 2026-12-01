@@ -58,6 +58,8 @@ Site pessoal em HTML, CSS e JavaScript, com versão em português e inglês. Tam
 
 - 🌐 Portfólio: [josearoldodev.vercel.app](https://josearoldodev.vercel.app)
 - <img src="icones/linkedin.png" alt="LinkedIn" height="18"> LinkedIn: [José Arôldo Maciel Neto](https://www.linkedin.com/in/joséarôldomacielneto)
+<!-- Logo da Credly: arquivo icones/credly.png, com fundo branco para aparecer bem também no tema escuro. height="26" ajusta o tamanho. -->
+- <img src="icones/credly.png" alt="Credly" height="26"> Medalhas digitais: [Meu perfil na Credly](https://www.credly.com/users/jose-aroldo-maciel-neto)
 
 ---
 
@@ -107,3 +109,4 @@ Personal website built with HTML, CSS and JavaScript, available in Portuguese an
 
 - 🌐 Portfolio: [josearoldodev.vercel.app/en](https://josearoldodev.vercel.app/en/)
 - <img src="icones/linkedin.png" alt="LinkedIn" height="18"> LinkedIn: [José Arôldo Maciel Neto](https://www.linkedin.com/in/joséarôldomacielneto)
+- <img src="icones/credly.png" alt="Credly" height="26"> Digital badges: [My Credly profile](https://www.credly.com/users/jose-aroldo-maciel-neto)
